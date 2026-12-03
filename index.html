@@ -51,8 +51,7 @@
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1.0625rem;
     line-height: 1.6;
-    overflow-wrap: break-word; /* Safari before 15.4 */
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
   }
 
   main, footer {
@@ -93,6 +92,7 @@
 
   .email {
     display: inline-block;
+    max-width: 100%;
     border: 2px solid transparent; /* forced colors drop the background; this keeps the button's edge */
     padding: calc(0.8rem - 2px) calc(1.25rem - 2px);
     border-radius: 0.6rem;
