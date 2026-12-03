@@ -51,7 +51,7 @@
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1.0625rem;
     line-height: 1.6;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
   }
 
   main, footer {
@@ -68,7 +68,7 @@
 
   h1 {
     margin: 0 0 2rem;
-    font-size: clamp(3rem, 13vw, 5.75rem);
+    font-size: clamp(min(3rem, 15vw), 13vw, 5.75rem);
     font-weight: 800;
     line-height: 0.94;
     letter-spacing: -0.045em;
@@ -92,15 +92,14 @@
 
   .email {
     display: inline-block;
-    padding: 0.8rem 1.25rem;
+    border: 2px solid transparent; /* forced colors drop the background; this keeps the button's edge */
+    padding: calc(0.8rem - 2px) calc(1.25rem - 2px);
     border-radius: 0.6rem;
     line-height: 1.35;
     background: var(--accent);
     color: var(--on-accent);
     font-weight: 600;
     text-decoration: none;
-    overflow-wrap: anywhere;
-    outline: 2px solid transparent; /* shown in forced-colors mode */
   }
   .email:hover { filter: brightness(1.12); }
   .email:focus-visible {
