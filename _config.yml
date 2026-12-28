@@ -1,0 +1,2 @@
+# Setting this replaces GitHub's default list, so CNAME is repeated here.
+exclude: ["*.md", "CNAME"]
