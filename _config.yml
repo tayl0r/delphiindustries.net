@@ -1,2 +1,2 @@
-# GitHub Pages publishes every file here. This keeps the docs off the site.
+# Keeps the docs off the site. Setting this replaces GitHub's default list, so CNAME is repeated here.
 exclude: ["*.md", "CNAME"]
