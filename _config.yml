@@ -1,2 +1,2 @@
-# Keeps the docs off the site. Setting this replaces GitHub's default list, so CNAME is repeated here.
+# Setting this replaces GitHub's default list, so CNAME is repeated here.
 exclude: ["*.md", "CNAME"]
